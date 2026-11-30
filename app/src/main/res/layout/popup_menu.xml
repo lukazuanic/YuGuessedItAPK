@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/box_secondary"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <ImageView
+        android:id="@+id/iv_avatar"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_gravity="center_horizontal"
+        android:importantForAccessibility="no"
+        android:src="@android:drawable/ic_menu_myplaces" />
+
+    <TextView
+        android:id="@+id/tv_username"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="8dp"
+        android:textColor="@color/text"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/btn_profile"
+        style="@style/MenuRow"
+        android:text="@string/profile" />
+
+    <TextView
+        android:id="@+id/btn_mode"
+        style="@style/MenuRow" />
+
+    <TextView
+        android:id="@+id/btn_songs"
+        style="@style/MenuRow"
+        android:text="@string/songs" />
+
+    <TextView
+        android:id="@+id/btn_language"
+        style="@style/MenuRow"
+        android:text="@string/language" />
+
+    <TextView
+        android:id="@+id/btn_theme"
+        style="@style/MenuRow"
+        android:text="@string/theme" />
+</LinearLayout>

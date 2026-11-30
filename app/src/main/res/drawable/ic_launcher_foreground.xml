@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon picture: two joined music notes -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#19E3E3"
+        android:pathData="M43,38 L76,30 L76,66 C76,71 71.5,75 66,75 C60.5,75 57,72 57,68 C57,64 61.500,60 67,60 C68.500,60 69.800,60.300 71,60.800 L71,44 L48,49.500 L48,72 C48,77 43.500,81 38,81 C32.500,81 29,78 29,74 C29,70 33.500,66 39,66 C40.500,66 41.800,66.300 43,66.800 Z" />
+</vector>

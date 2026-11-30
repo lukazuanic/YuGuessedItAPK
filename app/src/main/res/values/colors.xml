@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light theme colors. Dark theme colors are in values-night/colors.xml -->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg">#F4F5FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text">#14163A</color>
+    <color name="primary">#00796B</color>
+    <color name="secondary">#8E24AA</color>
+    <color name="outline">#9A9CC4</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="clip">#6600796B</color>
+    <color name="artist">#F9A825</color>
+</resources>

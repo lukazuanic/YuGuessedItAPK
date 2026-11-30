@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The game screen when the phone is sideways: listening on the left, guessing on the right -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+        <!-- Title and menu button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/title"
+                android:textColor="@color/text"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <ImageButton
+                android:id="@+id/btn_menu"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/box_secondary"
+                android:contentDescription="@string/menu"
+                android:src="@android:drawable/ic_menu_sort_by_size" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_mode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/box_primary"
+            android:padding="8dp"
+            android:text="@string/mode"
+            android:textColor="@color/text" />
+
+        <!-- Statistics -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                android:id="@+id/tv_streak"
+                style="@style/StatBox"
+                android:background="@drawable/box_primary" />
+
+            <TextView
+                android:id="@+id/tv_record"
+                style="@style/StatBox"
+                android:background="@drawable/box_secondary" />
+
+            <TextView
+                android:id="@+id/tv_win_rate"
+                style="@style/StatBox"
+                android:background="@drawable/box_primary" />
+
+            <TextView
+                android:id="@+id/tv_average"
+                style="@style/StatBox"
+                android:background="@drawable/box_secondary" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_feedback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:accessibilityLiveRegion="polite"
+            android:background="@drawable/box_secondary"
+            android:gravity="center"
+            android:padding="12dp"
+            android:textColor="@color/text" />
+
+        <!-- Segmented bar: a progress bar with the labels drawn on top of it -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="12dp">
+
+            <ProgressBar
+                android:id="@+id/pb_clip"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:max="6"
+                android:progressDrawable="@drawable/clip_progress" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <!-- Each label shows how many seconds that attempt adds -->
+                <TextView style="@style/ClipLabel" android:text="1 s" />
+                <TextView style="@style/ClipLabel" android:text="1 s" />
+                <TextView style="@style/ClipLabel" android:text="2 s" />
+                <TextView style="@style/ClipLabel" android:text="3 s" />
+                <TextView style="@style/ClipLabel" android:text="4 s" />
+                <TextView style="@style/ClipLabel" android:text="5 s" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Play and skip -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_play"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/box_primary"
+                android:text="@string/play"
+                android:textColor="@color/text" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_skip"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:background="@drawable/box_secondary"
+                android:text="@string/skip"
+                android:textColor="@color/text" />
+        </LinearLayout>
+
+        <!-- Volume -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <ImageView
+                android:id="@+id/iv_volume"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/box_empty"
+                android:importantForAccessibility="no"
+                android:padding="8dp"
+                android:src="@android:drawable/ic_lock_silent_mode_off" />
+
+            <SeekBar
+                android:id="@+id/sb_volume"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:contentDescription="@string/volume"
+                android:max="100"
+                android:progress="70"
+                android:progressTint="@color/primary"
+                android:thumbTint="@color/primary" />
+        </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="16dp">
+
+        <!-- The six guesses -->
+        <TextView android:id="@+id/tv_guess_1" style="@style/GuessBox" />
+        <TextView android:id="@+id/tv_guess_2" style="@style/GuessBox" />
+        <TextView android:id="@+id/tv_guess_3" style="@style/GuessBox" />
+        <TextView android:id="@+id/tv_guess_4" style="@style/GuessBox" />
+        <TextView android:id="@+id/tv_guess_5" style="@style/GuessBox" />
+        <TextView android:id="@+id/tv_guess_6" style="@style/GuessBox" />
+
+        <!-- Shown only when the round is over -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_share"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/box_primary"
+            android:text="@string/share"
+            android:textColor="@color/text"
+            android:visibility="gone" />
+
+        <!-- Typing a guess -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <AutoCompleteTextView
+                android:id="@+id/et_guess"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/box_empty"
+                android:completionThreshold="1"
+                android:dropDownHeight="160dp"
+                android:imeOptions="actionDone|flagNoExtractUi"
+                android:hint="@string/guess_hint"
+                android:inputType="text"
+                android:padding="12dp"
+                android:textColor="@color/text"
+                android:textColorHint="@color/outline" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_guess"
+                android:layout_width="wrap_content"
+                android:layout_height="56dp"
+                android:background="@drawable/box_filled"
+                android:text="@string/guess"
+                android:textColor="@color/on_primary" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_copyright"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="@string/copyright"
+            android:textColor="@color/text" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

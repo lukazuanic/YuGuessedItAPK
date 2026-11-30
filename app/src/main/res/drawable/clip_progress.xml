@@ -1,0 +1,12 @@
+<!-- Look of the segmented bar: the box behind, and the colored filled part on top -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background" android:drawable="@drawable/box_primary" />
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape>
+                <solid android:color="@color/clip" />
+                <corners android:radius="12dp" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

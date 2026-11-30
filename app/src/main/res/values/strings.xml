@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">YuGuessedIt</string>
+    <string name="title">♫ YuGuessedIt</string>
+    <string name="menu">Menu</string>
+    <string name="mode">UNLIMITED</string>
+    <string name="stat_streak">STREAK\n%d</string>
+    <string name="stat_record">BEST\n%d</string>
+    <string name="stat_win_rate">W.R.\n%d%%</string>
+    <string name="stat_average">AVG\n%.1f s</string>
+    <string name="play">▶ PLAY</string>
+    <string name="playing">PLAYING…</string>
+    <string name="skip">⏭ SKIP</string>
+    <string name="volume">Volume</string>
+    <string name="guess_hint">Type a song…</string>
+    <string name="guess">GUESS</string>
+    <string name="next_song">NEXT</string>
+    <string name="copyright">© Luka Žuanić, 2026</string>
+    <string name="start_hint">Listen and guess the song</string>
+    <string name="skipped">Skipped! Attempts left: %d</string>
+    <string name="wrong">Wrong! Attempts left: %d</string>
+    <string name="correct">Correct! %s</string>
+    <string name="answer">Answer: %s</string>
+    <string name="loading">Loading songs…</string>
+    <string name="no_internet">No internet. Press play to try again</string>
+    <string name="profile">Profile</string>
+    <string name="songs">Songs</string>
+    <string name="language">Language</string>
+    <string name="default_name">Player</string>
+    <string name="theme">Theme</string>
+    <string name="share">SHARE RESULT</string>
+    <string name="save">Save</string>
+
+    <!-- Used only by the unused template screens -->
+    <string name="action_settings">Settings</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="lorem_ipsum">Lorem ipsum</string>
+    <string name="win_title">🎉 You guessed it!</string>
+    <string name="win_message">%1$s
+
+Guessed after %2$d s</string>
+    <string name="my_songs">MY SONGS</string>
+    <string name="my_songs_mode">My songs (offline)</string>
+    <string name="online_mode">Online mode</string>
+    <string name="add_song">Add MP3</string>
+    <string name="no_songs">No songs yet. Open the menu, then Songs, then Add MP3</string>
+    <string name="song_details">Song details</string>
+    <string name="artist">Artist</string>
+    <string name="song_title">Song name</string>
+    <string name="start_second">Start playing at (second)</string>
+    <string name="delete">Delete</string>
+    <string name="fill_names">Enter the artist and the song name</string>
+    <string name="duplicate_song">This song is already on the list</string>
+    <string name="bad_start">The start second must be shorter than the song</string>
+    <string name="bad_file">This file can not be played</string>
+</resources>
