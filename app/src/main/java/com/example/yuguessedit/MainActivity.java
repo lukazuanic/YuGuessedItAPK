@@ -104,6 +104,7 @@ public class MainActivity extends AppCompatActivity {
         binding = ActivityMainBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
 
+        forgetRestoredRounds();
         loadStats();
 
         // Suggestions shown while the player types
@@ -165,6 +166,26 @@ public class MainActivity extends AppCompatActivity {
 
         loadGame();
         loadSongs();
+    }
+
+    // After a new install Android can bring back old saved data, with the same songs waiting to be
+    // played. Statistics and own songs stay, but the saved rounds are forgotten.
+    // The marker file is in the one folder that Android never backs up
+    private void forgetRestoredRounds() {
+        File marker = new File(getNoBackupFilesDir(), "installed");
+        if (marker.exists()) return;
+        for (String file : new String[]{"game", "offline"}) {
+            SharedPreferences.Editor editor = getSharedPreferences(file, MODE_PRIVATE).edit();
+            for (String key : new String[]{"song", "attempt", "roundOver", "won", "guesses", "usedSongs", "typed"}) {
+                editor.remove(key);
+            }
+            editor.apply();
+        }
+        try {
+            marker.createNewFile();
+        } catch (IOException e) {
+            // Without the marker the rounds are forgotten again next time
+        }
     }
 
     // false: the built-in songs from the internet. true: the player's own songs, no internet needed
