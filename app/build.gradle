@@ -3,19 +3,19 @@ plugins {
 }
 
 android {
-    namespace = "com.example.yuguessedit"
+    namespace = 'com.example.yuguessedit'
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.yuguessedit"
+        applicationId = 'com.example.yuguessedit'
         minSdk = 26
         targetSdk = 37
         versionCode = 1
-        versionName = "1.0"
+        versionName = '1.0'
 
-        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
     }
 
     buildTypes {
@@ -35,10 +35,10 @@ android {
 }
 
 dependencies {
-    implementation(libs.androidx.activity.ktx)
+    implementation(libs.androidx.activity)
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.constraintlayout)
-    implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.core)
     implementation(libs.material)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)

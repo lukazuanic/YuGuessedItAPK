@@ -118,8 +118,13 @@ public class MainActivity extends AppCompatActivity {
 
             if (insets.isVisible(WindowInsetsCompat.Type.ime())) {
                 view.post(() -> {
-                    View box = binding.etGuess;
-                    box.requestRectangleOnScreen(new Rect(0, 0, box.getWidth(), box.getHeight()));
+                    // requestRectangleOnScreen ignores the padding that keeps the keyboard clear,
+                    // so work out how far to scroll for the box to end just above the keyboard
+                    Rect box = new Rect();
+                    binding.etGuess.getDrawingRect(box);
+                    binding.getRoot().offsetDescendantRectToMyCoords(binding.etGuess, box);
+                    binding.getRoot().smoothScrollTo(0,
+                            box.bottom - view.getHeight() + view.getPaddingBottom());
                 });
             }
             return insets;
