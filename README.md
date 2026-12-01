@@ -60,7 +60,7 @@ APK nastaje u `app/build/outputs/apk/debug/`.
 
 ## Tehnologije
 
-Kotlin, XML sučelje s View Bindingom, `MediaPlayer` za reprodukciju, `SharedPreferences` za spremanje igre i iTunes Lookup API za isječke.
+Java, XML sučelje s View Bindingom, `MediaPlayer` za reprodukciju, `SharedPreferences` za spremanje igre i iTunes Lookup API za isječke.
 
 ## Struktura koda
 
@@ -68,8 +68,10 @@ Datoteke se nalaze u `app/src/main/java/com/example/yuguessedit/`.
 
 | Datoteka | Sadržaj |
 |---|---|
-| `MainActivity.kt` | Logika igre, popis pjesama i zaslon |
-| `MySongs.kt` | Spremanje vlastitih pjesama |
+| `MainActivity.java` | Zaslon i tijek igre |
+| `Game.java` | Pravila igre i popis pjesama |
+| `SongAdapter.java` | Prijedlozi pri upisu |
+| `MySong.java` | Spremanje vlastitih pjesama |
 
 ## Autor
 
