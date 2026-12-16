@@ -10,7 +10,7 @@
         android:layout_height="wrap_content"
         android:baselineAligned="false"
         android:orientation="horizontal"
-        android:padding="16dp">
+        android:padding="20dp">
 
         <LinearLayout
             android:layout_width="0dp"
@@ -29,9 +29,10 @@
                 android:layout_height="48dp"
                 android:layout_weight="1"
                 android:gravity="center"
+                android:letterSpacing="0.04"
                 android:text="@string/title"
-                android:textColor="@color/text"
-                android:textSize="28sp"
+                android:textColor="@color/primary"
+                android:textSize="30sp"
                 android:textStyle="bold" />
 
             <ImageButton
@@ -49,10 +50,15 @@
             android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:layout_marginTop="12dp"
-            android:background="@drawable/box_primary"
-            android:padding="8dp"
+            android:background="@drawable/box_pill"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
             android:text="@string/mode"
-            android:textColor="@color/text" />
+            android:textColor="@color/primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
 
         <!-- Statistics -->
         <LinearLayout
@@ -63,22 +69,22 @@
             <TextView
                 android:id="@+id/tv_streak"
                 style="@style/StatBox"
-                android:background="@drawable/box_primary" />
+                android:background="@drawable/box_empty" />
 
             <TextView
                 android:id="@+id/tv_record"
                 style="@style/StatBox"
-                android:background="@drawable/box_secondary" />
+                android:background="@drawable/box_empty" />
 
             <TextView
                 android:id="@+id/tv_win_rate"
                 style="@style/StatBox"
-                android:background="@drawable/box_primary" />
+                android:background="@drawable/box_empty" />
 
             <TextView
                 android:id="@+id/tv_average"
                 style="@style/StatBox"
-                android:background="@drawable/box_secondary" />
+                android:background="@drawable/box_empty" />
         </LinearLayout>
 
         <TextView
@@ -132,9 +138,11 @@
                 android:layout_height="56dp"
                 android:layout_marginEnd="8dp"
                 android:layout_weight="1"
-                android:background="@drawable/box_primary"
+                android:background="@drawable/box_filled"
                 android:text="@string/play"
-                android:textColor="@color/text" />
+                android:textColor="@color/on_primary"
+                android:textSize="16sp"
+                android:textStyle="bold" />
 
             <androidx.appcompat.widget.AppCompatButton
                 android:id="@+id/btn_skip"
@@ -143,7 +151,9 @@
                 android:layout_weight="1"
                 android:background="@drawable/box_secondary"
                 android:text="@string/skip"
-                android:textColor="@color/text" />
+                android:textColor="@color/text"
+                android:textSize="16sp"
+                android:textStyle="bold" />
         </LinearLayout>
 
         <!-- Volume -->
@@ -196,9 +206,11 @@
             android:layout_width="match_parent"
             android:layout_height="56dp"
             android:layout_marginTop="12dp"
-            android:background="@drawable/box_primary"
+            android:background="@drawable/box_filled"
             android:text="@string/share"
-            android:textColor="@color/text"
+            android:textColor="@color/on_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
             android:visibility="gone" />
 
         <!-- Typing a guess -->
@@ -239,7 +251,8 @@
             android:layout_marginTop="12dp"
             android:gravity="center"
             android:text="@string/copyright"
-            android:textColor="@color/text" />
+            android:textColor="@color/outline"
+            android:textSize="12sp" />
         </LinearLayout>
     </LinearLayout>
 </ScrollView>

@@ -3,13 +3,13 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="bg">#F4F5FB</color>
+    <color name="bg">#F2F4FA</color>
     <color name="surface">#FFFFFF</color>
-    <color name="text">#14163A</color>
-    <color name="primary">#00796B</color>
+    <color name="text">#161A3A</color>
+    <color name="primary">#00897B</color>
     <color name="secondary">#8E24AA</color>
-    <color name="outline">#9A9CC4</color>
+    <color name="outline">#B4B7D6</color>
     <color name="on_primary">#FFFFFF</color>
-    <color name="clip">#6600796B</color>
+    <color name="clip">#6600897B</color>
     <color name="artist">#F9A825</color>
 </resources>
